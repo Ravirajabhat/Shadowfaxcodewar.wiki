@@ -1,5 +1,3 @@
-Welcome to the Shadowfaxcodewar wiki! 
-
 Following are the Problem Statements in Shadowfaxcodewar(http://blog.venturesity.com/shahowfax-code-wars-hack-diary) organized by Venturesity (https://skillenza.com/)
 
 # Problem Statement
